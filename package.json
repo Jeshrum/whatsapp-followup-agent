@@ -1,0 +1,15 @@
+{
+  "name": "whatsapp-followup-agent",
+  "version": "0.1.0",
+  "description": "An AI agent that follows up on instalment payments over WhatsApp: reminders before, on and after each due date, Claude-written replies with tools, and a watchdog for unanswered messages.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0"
+  }
+}
